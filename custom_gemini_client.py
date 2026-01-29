@@ -1,3 +1,6 @@
+# by Kanziebub 2025-12-01
+# last updated: 2026-01-29
+
 import json
 import base64
 import requests
@@ -210,18 +213,3 @@ class Gemini:
         self.history.append({"role": "assistant", "text": reply_text})
 
         return reply_text
-
-
-"""
-### Basic Prompting Example
-```
-    gem = Gemini(
-        api_key="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-        model="gemini-2.0-flash")
-
-    result = gem.generate("Explain overfitting in one paragraph.")
-    print(result)
-```
-    > Overfitting happens when a machine learning model learns.... 
-```
-"""
